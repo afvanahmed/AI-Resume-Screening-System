@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Screening System</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+
+        <div class="logo">
+             🤖 RecruitIQ 1.0
+
+        </div>
+
+        <ul>
+
+            <li><a href="/">Home</a></li>
+
+            <li><a href="/job">Job Description</a></li>
+
+            <li><a href="/upload">Resume Upload</a></li>
+
+            
+
+            <li><a href="/about">About</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- Main Dashboard -->
+
+    <section class="container">
+
+        <!-- AI Core -->
+
+        <div class="ai-core">
+
+            <div class="outer-circle">
+
+                <div class="middle-circle">
+
+                    <div class="inner-circle"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <h1>AI Resume Screening System</h1>
+
+        <h2>
+            Next Generation Recruitment Intelligence
+        </h2>
+
+        <p class="subtitle">
+
+            An AI-powered platform that automatically analyses resumes and matches them with job descriptions using
+            <strong>Natural Language Processing</strong>,
+            <strong>TF-IDF</strong> and
+            <strong>Cosine Similarity</strong>.
+
+        </p>
+        <p>      A PRODUCT BY </p>
+
+       
+        <!-- Dashboard Cards -->
+
+        <h2 class="section-title">AHMED DEVELOPERS</h2>
+
+        <div class="dashboard">
+
+            <div class="dashboard-card">
+
+                <div class="icon">📄</div>
+
+                <h3>Upload Job Description</h3>
+
+                <p>Create a new job profile for AI matching.</p>
+                
+                <a href="/job" class="btn btn-blue">Open    </a>
+
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <div class="icon">📂</div>
+
+                <h3>Upload Resume</h3>
+
+                <p>Upload candidate resumes for screening.</p>
+
+                <a href="/upload" class="btn btn-blue  ">Open</a>
+
+            </div>
+
+           
+
+        </div>
+
+        <footer>
+
+            <p>
+                AI Resume Screening System
+            </p>
+
+            <small>
+                Flask • PostgreSQL • Scikit-Learn • HTML • CSS • JavaScript
+            </small>
+
+        </footer>
+
+    </section>
+
+</body>
+
+</html>

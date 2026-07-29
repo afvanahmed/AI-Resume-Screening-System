@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RecruitIQ | Job Description</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📄  Job Description</h1>
+
+<p>Fill in the details below to create a new job profile.</p>
+
+<form action="/save_job" method="POST">
+
+<input type="text"
+name="job_title"
+placeholder="Job Title"
+required>
+
+<input type="text"
+name="company"
+placeholder="Company Name"
+required>
+
+<input type="text"
+name="location"
+placeholder="Location">
+
+<input type="number"
+name="experience"
+placeholder="Experience (Years)">
+
+<input type="text"
+name="skills"
+placeholder="Required Skills (comma separated)"
+required>
+
+<textarea
+name="description"
+rows="8"
+placeholder="Enter complete Job Description..."
+required></textarea>
+
+<button type="submit">
+
+Save Job Description
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

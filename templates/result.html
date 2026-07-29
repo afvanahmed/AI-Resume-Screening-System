@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RecruitIQ - Resume Ranking</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    background:#0f172a;
+    color:white;
+    font-family:Poppins,sans-serif;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+}
+
+h1{
+    text-align:center;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#1e293b;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+}
+
+th{
+
+    background:#0ea5e9;
+
+    padding:18px;
+
+    font-size:18px;
+
+}
+
+td{
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #334155;
+
+}
+
+tr:hover{
+
+    background:#334155;
+
+}
+
+.score{
+
+    font-weight:bold;
+
+    color:#22c55e;
+
+}
+
+.match{
+
+    color:#22c55e;
+
+}
+
+.missing{
+
+    color:#ef4444;
+
+}
+
+ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🤖 RecruitIQ Resume Ranking</h1>
+
+<table>
+
+<tr>
+
+<th>Rank</th>
+
+<th>Resume</th>
+
+<th>Match %</th>
+
+<th>Matched Skills</th>
+
+<th>Missing Skills</th>
+
+</tr>
+
+{% for resume in results %}
+
+<tr>
+
+<td>{{ loop.index }}</td>
+
+<td>{{ resume.filename }}</td>
+
+<td class="score">
+
+{{ resume.match_percentage }} %
+
+</td>
+
+<td>
+
+<ul>
+
+{% for skill in resume.matched_skills %}
+
+<li class="match">✔ {{ skill }}</li>
+
+{% endfor %}
+
+</ul>
+
+</td>
+
+<td>
+
+<ul>
+
+{% for skill in resume.missing_skills %}
+
+<li class="missing">✖ {{ skill }}</li>
+
+{% endfor %}
+
+</ul>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</body>
+
+</html>
